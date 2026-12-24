@@ -52,7 +52,7 @@ export type NewsletterEmailProps = {
   /** "Dispatch" | "Opinion" | similar short label. */
   kicker: string;
   title: string;
-  /** Short email-only intro (often the dek). */
+  /** Short email-only intro (often the dek). Separate paragraphs with a blank line. */
   intro: string;
   ctaUrl: string;
   ctaLabel?: string;
@@ -127,7 +127,11 @@ export default function NewsletterEmail({
 
           <Text style={kickerStyle}>{kicker}</Text>
           <Heading style={heading}>{title}</Heading>
-          <Text style={text}>{intro}</Text>
+          {intro.split("\n\n").map((paragraph) => (
+            <Text key={paragraph} style={text}>
+              {paragraph}
+            </Text>
+          ))}
 
           {!hasSecondary && notes?.length ? (
             <Section style={notesSection}>
