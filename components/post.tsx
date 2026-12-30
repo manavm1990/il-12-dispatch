@@ -31,7 +31,7 @@ export default function Post({
     <article className="mx-auto max-w-190">
       <header className="mb-8 border-b-2 border-heading pb-5">
         <PostKicker categories={categories} postType={postType} />
-        <H1 className="mt-3.5 text-3xl leading-[1.15] font-extrabold md:text-[38px]">
+        <H1 className="mt-3.5 text-3xl leading-[1.15] font-extrabold md:text-[38px] lg:text-[38px]">
           {title}
         </H1>
         {dek ? (

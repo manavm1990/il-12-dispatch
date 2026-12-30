@@ -25,7 +25,7 @@ export default function PostCard({
         className="mb-10 block border-b border-border pb-9"
       >
         <PostKicker categories={categories} postType={postType} />
-        <H1 className="mt-3.5 text-4xl leading-tight font-extrabold tracking-tight md:text-[44px]">
+        <H1 className="mt-3.5 text-4xl leading-tight font-extrabold tracking-tight md:text-[44px] lg:text-[44px]">
           {title}
         </H1>
         {dek ? (
