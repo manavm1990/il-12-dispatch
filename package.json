@@ -40,7 +40,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-email": "^6.11.23",
-    "resend": "^6.51.2",
+    "resend": "^6.51.3",
     "sanity": "^7.1.0",
     "server-only": "^0.0.1",
     "styled-components": "^6.7.0",

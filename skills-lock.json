@@ -21,8 +21,8 @@
       "sourceType": "local"
     },
     "sanity-best-practices": {
-      "commit": "b27e02525af3b5cefaf7e1ab951b51950e485a33",
-      "computedHash": "b8d2803f3e11d0696eddf811e4538ed98200799cf8ea47fbbac2995fcdd2e4af",
+      "commit": "535d0f7f665131857b25ade4747bb648e00355b3",
+      "computedHash": "24a5530335e1f0ac3da122288d8d327fc4c5c19f4e99d6e3376c366944ed9b46",
       "skillPath": "skills/sanity-best-practices/SKILL.md",
       "source": "sanity-io/agent-toolkit",
       "sourceType": "github"
