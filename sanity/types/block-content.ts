@@ -54,6 +54,8 @@ export const blockContentType = defineType({
                 title: "URL",
                 name: "href",
                 type: "url",
+                validation: (rule) =>
+                  rule.uri({ scheme: ["http", "https", "mailto"] }),
               },
             ],
           },
